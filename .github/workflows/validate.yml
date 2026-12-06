@@ -6,5 +6,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update && sudo apt-get install -y lua5.4
-      - run: find client locale tests -name '*.lua' -exec luac5.4 -p {} \;
+      - run: find client translations tests -name '*.lua' -exec luac5.4 -p {} \;
       - run: lua5.4 tests/behavior.lua
